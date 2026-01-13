@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kita Ke Sana</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOCK SCREEN (WAJIB DI DALAM BODY) -->
+<div id="lock">
+  <div class="lock-box">
+    <p id="lockText">tidak semua orang boleh masuk</p>
+    <input type="password" id="pass" placeholder="dd-mm-yy">
+    <button id="unlockBtn">masuk</button>
+    <span id="error"></span>
+  </div>
+</div>
+
+<!-- HUJAN -->
+<canvas id="rain"></canvas>
+
+<!-- KONTEN -->
+<section class="content">
+  <h1>ruang luka</h1>
+
+  <p class="text">
+    Udah gak usah dicari lagi.<br>
+    Yang sudah pergi, biarin jadi abu.<br>
+    Kita cukup lihat dari jauh,<br>
+    sambil pelan-pelan beresin<br>
+    hati yang berantakan.
+  </p>
+
+  <p class="text delay">
+    Ada lelah yang tak selesai dengan tidur.<br>
+    Ada sepi yang tak sembuh oleh keramaian.
+  </p>
+  <p id="secret" class="secret">
+    ternyata melupakan mu tidaklah gampang aku merasa saat ini kamu memainkan peran yang aku mainkan dulu
+  </p>
+
+
+  <button id="music">▶ dengar lagu</button>
+</section>
+
+<audio id="audio" loop preload="auto">
+  <source src="hindia.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
